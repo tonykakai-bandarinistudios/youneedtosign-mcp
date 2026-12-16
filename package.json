@@ -1,0 +1,38 @@
+{
+  "name": "youneedtosign-mcp",
+  "version": "1.0.0",
+  "description": "Zero-login MCP server bridge for YouNeedToSign.com — sign PDF, Word (.docx), and image documents in chat with SHA-256 verification audit records and 72-hour signing links.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "youneedtosign-mcp": "./bin/youneedtosign-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "pdf",
+    "esignature",
+    "sign-pdf",
+    "youneedtosign",
+    "claude",
+    "cursor",
+    "chatgpt"
+  ],
+  "homepage": "https://youneedtosign.com/connect",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tonykakai-bandarinistudios/youneedtosign-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tonykakai-bandarinistudios/youneedtosign-mcp/issues"
+  },
+  "author": "YouNeedToSign <tony@youneedtosign.com>"
+}
